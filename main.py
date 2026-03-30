@@ -8,5 +8,6 @@ if __name__ == '__main__':
     print_hi(name)  
     print("This is a git practice file.")
     print_hi("Everyone")
+    print ("This is a git practice file. I am learning how to use git.")
     
     
